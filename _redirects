@@ -2,3 +2,4 @@
 /job/*  https://script.google.com/macros/s/AKfycbxA4Oa48IJNkjk0uvcw9G90MhHL8hhsgE0zszGi2IksVwd-Uf8DOiMbviedMOr6iADVjA/exec?page=jobOrderForm&tourCode=:splat  302
 /monthlyjob/*   https://script.google.com/macros/s/AKfycbxA4Oa48IJNkjk0uvcw9G90MhHL8hhsgE0zszGi2IksVwd-Uf8DOiMbviedMOr6iADVjA/exec?page=monthlyDriverEntry&tourCode=:splat   302
 /monthlybook/*  https://script.google.com/macros/s/AKfycbxA4Oa48IJNkjk0uvcw9G90MhHL8hhsgE0zszGi2IksVwd-Uf8DOiMbviedMOr6iADVjA/exec?page=monthlyCustomerSummary&tourCode=:splat   302
+/partner/*  https://script.google.com/macros/s/AKfycbxA4Oa48IJNkjk0uvcw9G90MhHL8hhsgE0zszGi2IksVwd-Uf8DOiMbviedMOr6iADVjA/exec?page=partnerRequest&tourCode=:splat  302
